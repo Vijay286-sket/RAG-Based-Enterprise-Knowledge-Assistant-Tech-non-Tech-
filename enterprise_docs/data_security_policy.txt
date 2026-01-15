@@ -1,0 +1,52 @@
+DATA SECURITY AND PRIVACY POLICY
+
+Overview
+This policy establishes guidelines for protecting company and customer data. All employees must comply with these requirements.
+
+Access Control
+- Use strong passwords (minimum 12 characters, mix of letters, numbers, symbols)
+- Enable multi-factor authentication (MFA) on all company accounts
+- Never share passwords or access credentials
+- Lock your workstation when away from your desk
+- Report lost or stolen devices immediately to IT Security
+
+Data Classification
+Level 1 - Public: Information approved for public release
+Level 2 - Internal: General business information for internal use only
+Level 3 - Confidential: Sensitive business data requiring protection
+Level 4 - Restricted: Highly sensitive data (customer PII, financial records, trade secrets)
+
+Data Handling Requirements
+Confidential and Restricted data must:
+- Be encrypted at rest and in transit
+- Only be accessed on approved company devices
+- Never be stored on personal devices or cloud storage
+- Be transmitted only through approved secure channels
+
+Customer Data Protection
+When handling customer data:
+- Access only data necessary for your job function
+- Never download customer data to personal devices
+- Delete customer data when no longer needed
+- Report any suspected data breaches within 1 hour to security@company.com
+
+Acceptable Use
+Company devices and networks may only be used for:
+- Legitimate business purposes
+- Reasonable personal use that doesn't interfere with work
+- Compliance with all company policies and applicable laws
+
+Prohibited activities include:
+- Accessing inappropriate or illegal content
+- Installing unauthorized software
+- Bypassing security controls
+- Using company resources for personal business ventures
+
+Incident Response
+If you suspect a security incident:
+1. Immediately disconnect affected devices from the network
+2. Contact IT Security at x5555 or security@company.com
+3. Do not attempt to investigate or fix the issue yourself
+4. Preserve all evidence and logs
+
+Violations of this policy may result in disciplinary action up to and including termination.

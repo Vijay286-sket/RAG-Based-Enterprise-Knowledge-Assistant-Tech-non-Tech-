@@ -1,0 +1,64 @@
+MACHINE LEARNING PIPELINE GUIDELINES
+
+Development Standards
+
+Version Control
+- All ML code must be stored in Git repositories
+- Use feature branches for development
+- Require code reviews before merging to main
+- Tag all production model versions
+
+Data Management
+- Store training data in the company data lake (S3://ml-data-lake/)
+- Document data sources and preprocessing steps
+- Maintain data versioning using DVC
+- Never commit raw data to Git repositories
+
+Experiment Tracking
+Use MLflow for all experiments:
+- Log hyperparameters, metrics, and artifacts
+- Tag experiments with project and team names
+- Document experiment objectives and results
+- Archive failed experiments for future reference
+
+Model Development Workflow
+1. Data Exploration: Analyze data quality and distributions
+2. Feature Engineering: Create and document features
+3. Model Training: Train multiple model variants
+4. Evaluation: Test on holdout set, measure key metrics
+5. Documentation: Update model cards with performance details
+
+Code Quality Standards
+- Write unit tests for data processing functions
+- Use type hints in Python code
+- Follow PEP 8 style guidelines
+- Document functions with docstrings
+- Maintain test coverage above 80%
+
+Model Validation
+Before deployment, models must:
+- Achieve minimum accuracy threshold (defined per project)
+- Pass bias and fairness audits
+- Be tested on edge cases and adversarial examples
+- Have documented failure modes
+
+Reproducibility Requirements
+All models must be reproducible:
+- Pin all dependency versions in requirements.txt
+- Set random seeds for all stochastic operations
+- Document hardware and software environment
+- Store model training scripts with model artifacts
+
+Performance Monitoring
+Production models require:
+- Real-time prediction latency monitoring
+- Data drift detection
+- Model performance tracking
+- Automated alerting for degradation
+
+Security Considerations
+- Scan dependencies for vulnerabilities
+- Never hardcode credentials in code
+- Use secrets management for API keys
+- Validate and sanitize all inputs
+- Implement rate limiting on model endpoints
